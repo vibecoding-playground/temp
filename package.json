@@ -1,0 +1,65 @@
+{
+  "name": "codesense-mcp",
+  "version": "1.0.0",
+  "description": "Intelligent Code Context Provider for AI Coding Tools via MCP",
+  "main": "dist/server/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server/index.ts",
+    "build": "tsc",
+    "start": "node dist/server/index.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist",
+    "precommit": "npm run type-check && npm run lint && npm run test"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-coding",
+    "code-analysis",
+    "cursor-ai",
+    "claude-code",
+    "typescript",
+    "git-analysis",
+    "dependency-analysis"
+  ],
+  "author": "Claude Code Assistant",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "@babel/parser": "^7.23.0",
+    "@babel/types": "^7.23.0",
+    "simple-git": "^3.20.0",
+    "glob": "^10.3.0",
+    "mime-types": "^2.1.35",
+    "dotenv": "^16.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "@types/jest": "^29.5.0",
+    "@types/mime-types": "^2.1.0",
+    "@typescript-eslint/eslint-plugin": "^6.7.0",
+    "@typescript-eslint/parser": "^6.7.0",
+    "eslint": "^8.50.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.0",
+    "tsx": "^3.14.0",
+    "typescript": "^5.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vibecoding-playground/temp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vibecoding-playground/temp/issues"
+  },
+  "homepage": "https://github.com/vibecoding-playground/temp#readme"
+}
